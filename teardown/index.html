@@ -24,6 +24,7 @@
 
 <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 
@@ -38,9 +39,15 @@
              width="760" height="237" fetchpriority="high">
       </picture>
     </a>
-    <nav class="nav" aria-label="Primary">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="nav-toggle-mark" aria-hidden="true"></span>
+      <span class="nav-toggle-label">Menu</span>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
       <a href="/#capabilities">Capabilities</a>
       <a href="/#approach">Approach</a>
+      <a href="/#work">Open Source</a>
       <a href="/#contact">Contact</a>
       <a class="btn btn--primary btn--sm nav-cta" href="https://calendar.app.google/qaUuo8DX3ebXDm2R6">Book a review</a>
     </nav>
@@ -162,8 +169,8 @@
         <p class="eyebrow">Who you&rsquo;re talking to</p>
         <h2>Single Barrel Labs</h2>
         <p class="section-lede">
-          A software engineering practice in Denver, started in 2026 by an engineer who has
-          been building software since 2003. The last few years: mostly AI systems running in
+          A software engineering studio in Denver, started in 2026 by an engineer who has
+          been building software since 2003. Recent work: AI systems running in
           production. You know the work; we know what can be taken off your desk.
         </p>
       </div>
@@ -178,10 +185,64 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p>&copy; 2026 Single Barrel Labs LLC &middot; Denver, Colorado</p>
-    <p><a href="/">Home</a> &middot; <a href="/privacy/">Privacy</a></p>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="/assets/brand/lockup-dark.png" alt="Single Barrel Labs"
+             width="760" height="237" loading="lazy" decoding="async">
+        <p>Bespoke software, applied AI, and connected systems.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <p class="footer-label">Navigate</p>
+        <a href="/#capabilities">Capabilities</a>
+        <a href="/#approach">Approach</a>
+        <a href="/#work">Open Source</a>
+        <a href="/teardown/">Free review</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+
+      <div class="footer-contact">
+        <p class="footer-label">Get in touch</p>
+        <a href="mailto:info@singlebarrellabs.com">info@singlebarrellabs.com</a>
+        <a href="tel:+17193471146">(719)&nbsp;347&#8209;1146</a>
+        <p class="footer-place">singlebarrellabs.com</p>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <p>&copy; 2026 Single Barrel Labs LLC</p>
+      <p>Single Barrel Labs&trade; &middot; All rights reserved</p>
+    </div>
   </div>
 </footer>
+
+<script>
+  (function () {
+    var toggle = document.querySelector(".nav-toggle");
+    var nav = document.getElementById("primary-nav");
+    if (!toggle || !nav) return;
+
+    function setOpen(open) {
+      toggle.setAttribute("aria-expanded", String(open));
+      nav.classList.toggle("is-open", open);
+    }
+
+    toggle.addEventListener("click", function () {
+      setOpen(toggle.getAttribute("aria-expanded") !== "true");
+    });
+
+    nav.addEventListener("click", function (event) {
+      if (event.target.closest("a")) setOpen(false);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+  })();
+</script>
 
 </body>
 </html>
