@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * Regenerates the open-source project list in index.html from the GitHub org's
- * public repositories.
+ * Regenerates the open-source project list in open-source/index.html from the
+ * GitHub org's public repositories.
  *
  *   node scripts/sync-projects.mjs            # rewrite index.html
  *   node scripts/sync-projects.mjs --dry-run  # print the generated HTML only
@@ -22,6 +22,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const HTML_PATH = path.join(ROOT, "index.html");
+const DEFAULT_GRID_PAGE = "open-source/index.html";
 const CONFIG_PATH = path.join(ROOT, "data", "projects.json");
 
 const CARD_INDENT = "      ";
@@ -167,7 +168,7 @@ function assertConfigMatches(entries, config) {
   );
 }
 
-function replaceBlock(html, name, content, indent) {
+function replaceBlock(html, name, content, indent, file = "index.html") {
   const pattern = new RegExp(
     `(<!--\\s*${name}:start\\s*-->)[\\s\\S]*?(<!--\\s*${name}:end\\s*-->)`,
     "g",
@@ -175,7 +176,7 @@ function replaceBlock(html, name, content, indent) {
   const matches = html.match(pattern);
   if (!matches || matches.length !== 1) {
     throw new Error(
-      `index.html must contain exactly one ${name}:start / ${name}:end marker pair (found ${matches?.length ?? 0})`,
+      `${file} must contain exactly one ${name}:start / ${name}:end marker pair (found ${matches?.length ?? 0})`,
     );
   }
   return html.replace(pattern, `$1\n${content}\n${indent}$2`);
@@ -189,6 +190,8 @@ async function main() {
   const order = config.order ?? [];
   const overrides = config.overrides ?? {};
   const gridMax = Number.isInteger(config.gridMax) ? config.gridMax : 6;
+  const gridPage = config.gridPage ?? DEFAULT_GRID_PAGE;
+  const GRID_PATH = path.join(ROOT, gridPage);
 
   const repos = await fetchRepos(org);
   const entries = repos
@@ -202,7 +205,7 @@ async function main() {
     });
 
   if (entries.length === 0) {
-    throw new Error(`no usable repositories returned for ${org}; index.html left untouched`);
+    throw new Error(`no usable repositories returned for ${org}; pages left untouched`);
   }
 
   assertConfigMatches(entries, config);
@@ -215,8 +218,11 @@ async function main() {
     return;
   }
 
+  let gridHtml = await readFile(GRID_PATH, "utf8");
+  gridHtml = replaceBlock(gridHtml, "projects", grid, CARD_INDENT, gridPage);
+  await writeFile(GRID_PATH, gridHtml);
+
   let html = await readFile(HTML_PATH, "utf8");
-  html = replaceBlock(html, "projects", grid, CARD_INDENT);
   html = replaceBlock(html, "projects-footer", footer, FOOTER_INDENT);
   await writeFile(HTML_PATH, html);
 
