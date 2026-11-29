@@ -90,6 +90,22 @@ function copyFor(repo, override) {
   return "Source and documentation on GitHub.";
 }
 
+/** SPDX ids are shorthand. Show the reader what the badge means. */
+const LICENSE_NAMES = {
+  MIT: "MIT license",
+  "Apache-2.0": "Apache 2.0 license",
+  "GPL-3.0": "GPL 3.0 license",
+  "AGPL-3.0": "AGPL 3.0 license",
+  ISC: "ISC license",
+  "BSD-3-Clause": "BSD 3-Clause license",
+  "BSD-2-Clause": "BSD 2-Clause license",
+  "MPL-2.0": "MPL 2.0 license",
+};
+
+function licenseLabel(license) {
+  return LICENSE_NAMES[license] ?? license;
+}
+
 function licenseFor(repo, override) {
   return override?.license ?? repo.license?.spdx_id ?? null;
 }
@@ -109,7 +125,7 @@ function renderCard(repo, override) {
     `${indent}  </p>`,
     `${indent}  <p class="card-foot">`,
   ];
-  if (license) lines.push(`${indent}    <span>${escapeHtml(license)}</span>`);
+  if (license) lines.push(`${indent}    <span>${escapeHtml(licenseLabel(license))}</span>`);
   lines.push(
     `${indent}    <a class="card-link" href="${href}" target="_blank" rel="noopener">View source<span aria-hidden="true"> ↗</span></a>`,
     `${indent}  </p>`,
