@@ -17,7 +17,7 @@ Node script that refreshes the open-source list from GitHub before publishing.
 | `privacy/index.html` | Privacy policy, used as the policy URL for ad lead forms |
 | `styles.css` | Design tokens, components, layout |
 | `scripts/sync-projects.mjs` | Regenerates the open-source list from GitHub |
-| `scripts/check-site.mjs` | Fails the build when the hand-copied header, footer or copyright drift apart between pages |
+| `scripts/check-site.mjs` | Fails the build when the hand-copied header, footer or copyright drift apart between pages, or when visible text carries an unexpanded acronym |
 | `data/projects.json` | Curated copy, ordering, and exclusions for that list |
 | `sitemap.xml`, `robots.txt` | Search engine configuration |
 | `assets/brand/` | Approved lockup and emblem, trimmed for web |
@@ -73,6 +73,11 @@ Two marker pairs delimit the generated regions — the cards in
 ```
 
 The target for the cards is `gridPage` in `data/projects.json`.
+
+The same check refuses an acronym the reader would have to guess. Each page gets
+an allowlist in `ACRONYM_ALLOWED`; an abbreviation either appears there with a
+reason, or it is expanded in the page's own text. `MIT` passes only as "MIT
+license". A new abbreviation fails the build until someone decides which it is.
 
 The deploy workflow runs `node scripts/sync-projects.mjs`, then
 `node scripts/check-site.mjs`, after checkout and before the Pages artifact is

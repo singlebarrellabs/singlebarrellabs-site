@@ -36,7 +36,7 @@
     },
     "opencode-media-panel": {
       "kicker": "OpenCode v2 terminal plugin &middot; TypeScript",
-      "copy": "Plays GIFs and video inside the terminal UI, in a session panel \u2014 media stays with the work instead of in another window."
+      "copy": "Plays GIFs and video inside the terminal, in a session panel \u2014 media stays with the work instead of in another window."
     },
     "google-workspace-admin-mcp": {
       "kicker": "MCP server &middot; in development",
