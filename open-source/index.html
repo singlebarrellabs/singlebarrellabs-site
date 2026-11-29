@@ -223,13 +223,16 @@
     </div>
 
     <div class="footer-legal">
-      <p>&copy; 2026 Single Barrel Labs LLC</p>
+      <p>&copy; <span id="year">2026</span> Single Barrel Labs LLC</p>
       <p>Single Barrel Labs&trade; &middot; All rights reserved</p>
     </div>
   </div>
 </footer>
 
 <script>
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
   (function () {
     var toggle = document.querySelector(".nav-toggle");
     var nav = document.getElementById("primary-nav");
