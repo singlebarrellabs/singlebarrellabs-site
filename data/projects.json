@@ -1,7 +1,8 @@
 {
   "org": "singlebarrellabs",
   "siteRepo": "singlebarrellabs-site",
-  "gridMax": 6,
+  "gridMax": 12,
+  "gridPage": "open-source/index.html",
   "exclude": [],
   "order": [
     "google-services-mcp",
@@ -15,31 +16,31 @@
   "overrides": {
     "google-services-mcp": {
       "kicker": "MCP server &middot; TypeScript",
-      "copy": "134 tools across 11 Google services — Gmail, Calendar, Meet, Drive, Contacts, Tasks, Sheets, Docs, Slides, YouTube, and Forms — with multi-account OAuth, so an agent works against real user data."
+      "copy": "134 tools across 11 Google services \u2014 Gmail, Calendar, Meet, Drive, Contacts, Tasks, Sheets, Docs, Slides, YouTube, and Forms \u2014 with multi-account OAuth, so an agent works against real user data."
     },
     "vscode-mcp-server": {
       "kicker": "MCP server &middot; TypeScript",
-      "copy": "54 VS Code tools over SSE — debugger, integrated terminal, language servers, file operations, and command execution — so an agent can read, write, and debug a real workspace."
+      "copy": "54 VS Code tools over SSE \u2014 debugger, integrated terminal, language servers, file operations, and command execution \u2014 so an agent can read, write, and debug a real workspace."
     },
     "pcbway-mcp-server": {
       "kicker": "MCP server &middot; TypeScript",
-      "copy": "16 tools over the PCBWay Partner API — instant PCB and SMT assembly quotes, order lifecycle (place, confirm, cancel, track), shipping costs, and account balance."
+      "copy": "16 tools over the PCBWay Partner API \u2014 instant PCB and SMT assembly quotes, order lifecycle (place, confirm, cancel, track), shipping costs, and account balance."
     },
     "opencode-model-failover": {
       "kicker": "OpenCode v2 plugin &middot; JavaScript",
-      "copy": "Moves a session to the next healthy model in a chain you define when a provider rate-limits, times out, or fails — with retryable-only filtering, cooldowns, and no runtime dependencies."
+      "copy": "Moves a session to the next healthy model in a chain you define when a provider rate-limits, times out, or fails \u2014 with retryable-only filtering, cooldowns, and no runtime dependencies."
     },
     "opencode-rtk-plugin": {
       "kicker": "OpenCode v2 plugin &middot; JavaScript",
-      "copy": "Routes every shell command through <code>rtk</code> so command output reaches the model in compressed form. The upstream project reports 60–90% fewer tokens on common dev commands."
+      "copy": "Routes every shell command through <code>rtk</code> so command output reaches the model in compressed form. The upstream project reports 60\u201390% fewer tokens on common dev commands."
     },
     "opencode-media-panel": {
       "kicker": "OpenCode v2 TUI plugin &middot; TypeScript",
-      "copy": "Plays GIFs and video inside the terminal UI, in a session panel — media stays with the work instead of in another window."
+      "copy": "Plays GIFs and video inside the terminal UI, in a session panel \u2014 media stays with the work instead of in another window."
     },
     "google-workspace-admin-mcp": {
       "kicker": "MCP server &middot; in development",
-      "copy": "Brings the Workspace admin plane into an agent — Directory, Reports, Alert Center, Vault, Cloud Search, Data Transfer, and Licensing. Admin OAuth only: no impersonation, no service accounts."
+      "copy": "Brings the Workspace admin plane into an agent \u2014 Directory, Reports, Alert Center, Vault, Cloud Search, Data Transfer, and Licensing. Admin OAuth only: no impersonation, no service accounts."
     }
   }
 }

@@ -11,7 +11,8 @@ Node script that refreshes the open-source list from GitHub before publishing.
 
 | File | Purpose |
 |---|---|
-| `index.html` | Homepage: capabilities, approach, open source, small business, engagements, contact |
+| `index.html` | Homepage: small business, capabilities, open source, engagements, contact |
+| `open-source/index.html` | The generated open-source project list |
 | `teardown/index.html` | Free-20-minute-review offer page (URL kept at `/teardown/`) |
 | `privacy/index.html` | Privacy policy, used as the policy URL for ad lead forms |
 | `styles.css` | Design tokens, components, layout |
@@ -58,16 +59,19 @@ ivory surfaces.
 
 ## Open-source project list
 
-The cards under "Engineering in Practice" and the footer repository links are
-generated from the public repositories of the `singlebarrellabs` org, so a new
-repository appears on the site without an HTML edit.
+The cards on `/open-source/` and the footer repository links are generated from
+the public repositories of the `singlebarrellabs` org, so a new repository
+appears on the site without an HTML edit.
 
-Two marker pairs in `index.html` delimit the generated regions:
+Two marker pairs delimit the generated regions — the cards in
+`open-source/index.html`, the footer links in `index.html`:
 
 ```html
 <!-- projects:start -->        … cards …        <!-- projects:end -->
 <!-- projects-footer:start --> … links …        <!-- projects-footer:end -->
 ```
+
+The target for the cards is `gridPage` in `data/projects.json`.
 
 The deploy workflow runs `node scripts/sync-projects.mjs` after checkout and
 before the Pages artifact is uploaded. The published page is therefore plain
@@ -82,6 +86,7 @@ both leave the page intact.
 | `org` | Org to list (default `singlebarrellabs`) |
 | `siteRepo` | Excluded automatically (default `singlebarrellabs-site`) |
 | `gridMax` | Most cards that stay a three-column grid (default `6`); above it the list becomes one scrolling row |
+| `gridPage` | Page the cards are written into (default `open-source/index.html`) |
 | `exclude` | Repositories to leave off the page |
 | `order` | Names first, in this order; anything else follows alphabetically |
 | `overrides` | Per-repo `kicker`, `copy`, `license` |
@@ -101,7 +106,7 @@ peeks past the right edge as the affordance, and the row is focusable
 (`tabindex="0"`, `role="region"`) so Safari and Firefox users can pan it from
 the keyboard.
 
-Sync locally (writes `index.html`, commit the result if you want the fallback to
+Sync locally (writes `open-source/index.html`, commit the result if you want the fallback to
 stay current):
 
 ```sh
