@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open source — Single Barrel Labs</title>
+<meta name="description" content="MCP servers and editor plugins built and maintained by Single Barrel Labs, published under MIT. The source is public.">
+<link rel="canonical" href="https://singlebarrellabs.com/open-source/">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#202329">
+<meta name="robots" content="index,follow">
+
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Single Barrel Labs">
+<meta property="og:title" content="Open source — Single Barrel Labs">
+<meta property="og:description" content="MCP servers and editor plugins built and maintained by Single Barrel Labs, published under MIT.">
+<meta property="og:url" content="https://singlebarrellabs.com/open-source/">
+<meta property="og:image" content="https://singlebarrellabs.com/assets/og-image.png">
+
+<link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Single Barrel Labs, home">
+      <picture>
+        <source media="(max-width: 33.99rem)" srcset="/assets/brand/emblem.webp" width="760" height="719">
+        <img src="/assets/brand/lockup-dark.png" alt="Single Barrel Labs"
+             width="760" height="237" fetchpriority="high">
+      </picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="nav-toggle-mark" aria-hidden="true"></span>
+      <span class="nav-toggle-label">Menu</span>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="/#capabilities">What we do</a>
+      <a href="/#engagements">Ways to work</a>
+      <a href="/open-source/">Open source</a>
+      <a class="btn btn--primary btn--sm nav-cta" href="https://calendar.app.google/qaUuo8DX3ebXDm2R6">Book a free review</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section section--ivory" id="top">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Open source</p>
+        <h1>Tools we maintain in the open</h1>
+        <p class="section-lede">
+          MCP servers and editor plugins, published under MIT. Not client work. The source
+          is public, so you can see how we write software before you hire us.
+        </p>
+      </div>
+
+      <!-- projects:start -->
+      <div class="card-grid card-grid--three">
+        <article class="card">
+          <p class="card-index">MCP server &middot; TypeScript</p>
+          <h3>google-services-mcp</h3>
+          <p class="card-copy">
+            134 tools across 11 Google services — Gmail, Calendar, Meet,
+            Drive, Contacts, Tasks, Sheets, Docs, Slides, YouTube, and Forms —
+            with multi-account OAuth, so an agent works against real user
+            data.
+          </p>
+          <p class="card-foot">
+            <span>MIT</span>
+            <a class="card-link" href="https://github.com/singlebarrellabs/google-services-mcp" target="_blank" rel="noopener">View source<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="card-index">MCP server &middot; TypeScript</p>
+          <h3>vscode-mcp-server</h3>
+          <p class="card-copy">
+            54 VS Code tools over SSE — debugger, integrated terminal,
+            language servers, file operations, and command execution — so an
+            agent can read, write, and debug a real workspace.
+          </p>
+          <p class="card-foot">
+            <span>MIT</span>
+            <a class="card-link" href="https://github.com/singlebarrellabs/vscode-mcp-server" target="_blank" rel="noopener">View source<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="card-index">MCP server &middot; TypeScript</p>
+          <h3>pcbway-mcp-server</h3>
+          <p class="card-copy">
+            16 tools over the PCBWay Partner API — instant PCB and SMT
+            assembly quotes, order lifecycle (place, confirm, cancel, track),
+            shipping costs, and account balance.
+          </p>
+          <p class="card-foot">
+            <span>MIT</span>
+            <a class="card-link" href="https://github.com/singlebarrellabs/pcbway-mcp-server" target="_blank" rel="noopener">View source<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="card-index">OpenCode v2 plugin &middot; JavaScript</p>
+          <h3>opencode-model-failover</h3>
+          <p class="card-copy">
+            Moves a session to the next healthy model in a chain you define
+            when a provider rate-limits, times out, or fails — with
+            retryable-only filtering, cooldowns, and no runtime dependencies.
+          </p>
+          <p class="card-foot">
+            <span>MIT</span>
+            <a class="card-link" href="https://github.com/singlebarrellabs/opencode-model-failover" target="_blank" rel="noopener">View source<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="card-index">OpenCode v2 plugin &middot; JavaScript</p>
+          <h3>opencode-rtk-plugin</h3>
+          <p class="card-copy">
+            Routes every shell command through <code>rtk</code> so command
+            output reaches the model in compressed form. The upstream project
+            reports 60–90% fewer tokens on common dev commands.
+          </p>
+          <p class="card-foot">
+            <span>MIT</span>
+            <a class="card-link" href="https://github.com/singlebarrellabs/opencode-rtk-plugin" target="_blank" rel="noopener">View source<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="card-index">OpenCode v2 TUI plugin &middot; TypeScript</p>
+          <h3>opencode-media-panel</h3>
+          <p class="card-copy">
+            Plays GIFs and video inside the terminal UI, in a session panel —
+            media stays with the work instead of in another window.
+          </p>
+          <p class="card-foot">
+            <span>MIT</span>
+            <a class="card-link" href="https://github.com/singlebarrellabs/opencode-media-panel" target="_blank" rel="noopener">View source<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="card-index">MCP server &middot; in development</p>
+          <h3>google-workspace-admin-mcp</h3>
+          <p class="card-copy">
+            Brings the Workspace admin plane into an agent — Directory,
+            Reports, Alert Center, Vault, Cloud Search, Data Transfer, and
+            Licensing. Admin OAuth only: no impersonation, no service
+            accounts.
+          </p>
+          <p class="card-foot">
+            <span>MIT</span>
+            <a class="card-link" href="https://github.com/singlebarrellabs/google-workspace-admin-mcp" target="_blank" rel="noopener">View source<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+      </div>
+      <!-- projects:end -->
+
+      <p class="inline-link">
+        <a href="https://github.com/singlebarrellabs" target="_blank" rel="noopener">All repositories on GitHub<span aria-hidden="true"> &nearr;</span></a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--charcoal" id="cta">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--dark">Small business</p>
+        <h2>If the work is admin, start with the free review.</h2>
+        <p class="section-lede section-lede--dark">
+          Twenty minutes on a call, one page back: the hours the work takes, what they cost,
+          and what to do about it. Free, weekdays at 12:00 and 17:30 Mountain Time.
+        </p>
+      </div>
+      <p>
+        <a class="btn btn--primary" href="https://calendar.app.google/qaUuo8DX3ebXDm2R6">Book a free review</a>
+        <a class="btn btn--ghost" href="/">Back to the studio</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="/assets/brand/lockup-dark.png" alt="Single Barrel Labs"
+             width="760" height="237" loading="lazy" decoding="async">
+        <p>Software and automation for small businesses.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <p class="footer-label">Navigate</p>
+        <a href="/#capabilities">What we do</a>
+        <a href="/#engagements">Ways to work</a>
+        <a href="/open-source/">Open source</a>
+        <a href="/teardown/">Free review</a>
+        <a href="/#contact">Contact</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+
+      <div class="footer-contact">
+        <p class="footer-label">Get in touch</p>
+        <a href="mailto:info@singlebarrellabs.com">info@singlebarrellabs.com</a>
+        <a href="tel:+17193471146">(719)&nbsp;347&#8209;1146</a>
+        <p class="footer-place">singlebarrellabs.com</p>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <p>&copy; 2026 Single Barrel Labs LLC</p>
+      <p>Single Barrel Labs&trade; &middot; All rights reserved</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var toggle = document.querySelector(".nav-toggle");
+    var nav = document.getElementById("primary-nav");
+    if (!toggle || !nav) return;
+
+    function setOpen(open) {
+      toggle.setAttribute("aria-expanded", String(open));
+      nav.classList.toggle("is-open", open);
+    }
+
+    toggle.addEventListener("click", function () {
+      setOpen(toggle.getAttribute("aria-expanded") !== "true");
+    });
+
+    nav.addEventListener("click", function (event) {
+      if (event.target.closest("a")) setOpen(false);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>
