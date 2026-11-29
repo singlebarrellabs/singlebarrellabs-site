@@ -53,8 +53,8 @@ Never quote a build price on the call. It goes on the page.
 page honest.
 
 **8. If you want it built** — fixed fee for a defined scope: one workflow, one integration,
-documented handover. Excludes hosting fees, third-party licences, and anything requiring
-personal or clinical data. Scope, support period, and fee are set per engagement; do not publish a
+documented handover. Excludes hosting fees and third-party licences; records handling is
+agreed per engagement. Scope, support period, and fee are set per engagement; do not publish a
 number or a support term here until you have one you can defend.
 
 **9. One line at the bottom** — either "worth doing" or "not worth doing".
@@ -62,6 +62,6 @@ number or a support term here until you have one you can defend.
 ## Rules
 
 - No files received. Screen share only. If a file arrives by email, delete it and say so.
-- If the work needs regulated data (health, financial, legal), decline. Different engagement,
-  different contract requirements.
+- Regulated data (health, financial, legal) is a separate engagement with its own contract
+  terms, quoted accordingly. Never silently accept it under the review.
 - Send the page even when the answer is no.
