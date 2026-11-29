@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: write
   pages: write
   id-token: write
 
@@ -30,6 +31,20 @@ jobs:
         run: node scripts/sync-projects.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # upload-pages-artifact does not overwrite. Re-running a failed job in the
+      # same run uploads a second artifact with the same name, and deploy-pages
+      # then refuses to guess which one to use. Clearing any earlier attempt keeps
+      # re-runs working.
+      - name: Remove a Pages artifact left by an earlier attempt
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" \
+            --jq '.artifacts[] | select(.name == "github-pages") | .id' |
+          while read -r id; do
+            [ -n "$id" ] && gh api -X DELETE "repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}"
+          done
+
       - uses: actions/upload-pages-artifact@v5
         with:
           path: .
