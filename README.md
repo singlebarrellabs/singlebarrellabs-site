@@ -1,6 +1,7 @@
 # singlebarrellabs-site
 
-One-page site for Single Barrel Labs LLC, served at singlebarrellabs.com.
+Site for Single Barrel Labs LLC, served at singlebarrellabs.com: the homepage,
+the free-review offer page, and the privacy policy.
 
 Static HTML and CSS with one small inline script for the mobile menu. No build
 step, no dependencies, no framework. The deploy workflow runs one dependency-free
@@ -10,7 +11,9 @@ Node script that refreshes the open-source list from GitHub before publishing.
 
 | File | Purpose |
 |---|---|
-| `index.html` | The page |
+| `index.html` | Homepage: capabilities, approach, open source, small business, engagements, contact |
+| `teardown/index.html` | Free-20-minute-review offer page (URL kept at `/teardown/`) |
+| `privacy/index.html` | Privacy policy, used as the policy URL for ad lead forms |
 | `styles.css` | Design tokens, components, layout |
 | `scripts/sync-projects.mjs` | Regenerates the open-source list from GitHub |
 | `data/projects.json` | Curated copy, ordering, and exclusions for that list |
