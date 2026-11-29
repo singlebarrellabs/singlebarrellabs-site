@@ -62,5 +62,6 @@ number or a support term here until you have one you can defend.
 ## Rules
 
 - No files received. Screen share only. If a file arrives by email, delete it and say so.
-- If the work involves patient or clinical records, decline. That is a different engagement, with its own contract requirements.
+- If the work needs regulated data (health, financial, legal), decline. Different engagement,
+  different contract requirements.
 - Send the page even when the answer is no.
