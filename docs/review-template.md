@@ -34,11 +34,16 @@ Never quote a build price on the call. It goes on the page.
 
 ## The page (one page, no deck, sent within two business days)
 
-**1. What we looked at** — date, and the one document shown.
+The offer page says "one page" five times. This is the constraint that keeps it
+true: everything below goes on a single page. When it does not fit, cut detail,
+not the page count. Write it at 11pt, no cover, no appendix, no screenshots.
+
+**1. What we looked at** — date, and the one document shown. One line.
 
 **2. The task** — one sentence. Something they could repeat to a colleague.
 
-**3. How it works now** — numbered steps, who does each, how often.
+**3. How it works now** — numbered steps, who does each, how often. Keep this to six
+steps; if the process has more, group them.
 
 **4. Hours per week** — the arithmetic, visible. Label the basis: `observed` or `client estimate`.
 
@@ -50,7 +55,7 @@ Never quote a build price on the call. It goes on the page.
 - *Automated:* what gets built, what it needs from them, build size in days. Estimate only.
 
 **7. What we assumed** — every assumption, in a list. This is the section that keeps the
-page honest.
+page honest. Three lines maximum; anything longer belongs on the call.
 
 **8. If you want it built** — fixed fee for a defined scope: one workflow, one integration,
 documented handover. Scope, support period, and fee are set per engagement; do not publish a
