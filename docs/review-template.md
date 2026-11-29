@@ -1,6 +1,6 @@
-# Free 20-minute review — call script and one-page output
+# Free 20-minute review — call script and write-up
 
-Internal document. The offer page promises a call and one page back; this is both.
+Internal document. The offer page promises a call and a short write-up; this is both.
 
 ## The call (20 minutes)
 
@@ -27,16 +27,16 @@ Multiply by the admin rate the client gives you. Say the number and ask if it so
 - A change you can make by hand
 - Automate these two steps, roughly N days of build, needs X from you
 
-**18:00 — Close.** "I'll send the page within two business days. If you want it built we'll
+**18:00 — Close.** "I'll send the write-up within two business days. If you want it built we'll
 quote it; if not, that's the end of it."
 
-Never quote a build price on the call. It goes on the page.
+Never quote a build price on the call. It goes in the write-up.
 
-## The page (one page, no deck, sent within two business days)
+## The write-up (short, no deck, sent within two business days)
 
-The offer page says "one page" five times. This is the constraint that keeps it
-true: everything below goes on a single page. When it does not fit, cut detail,
-not the page count. Write it at 11pt, no cover, no appendix, no screenshots.
+The offer page promises a short write-up, not a report. One or two pages at 11pt,
+no cover, no appendix, no screenshots. If it runs longer than that, cut detail,
+not the number of sections — a short document is the thing that gets read.
 
 **1. What we looked at** — date, and the one document shown. One line.
 
@@ -55,7 +55,7 @@ steps; if the process has more, group them.
 - *Automated:* what gets built, what it needs from them, build size in days. Estimate only.
 
 **7. What we assumed** — every assumption, in a list. This is the section that keeps the
-page honest. Three lines maximum; anything longer belongs on the call.
+write-up honest. Three lines maximum; anything longer belongs on the call.
 
 **8. If you want it built** — fixed fee for a defined scope: one workflow, one integration,
 documented handover. Scope, support period, and fee are set per engagement; do not publish a
@@ -69,4 +69,4 @@ number or a support term here until you have one you can defend.
 - Regulated data (personal, clinical, financial, legal) is a separate engagement with its
   own contract terms, quoted accordingly. Ask what it is before accepting it under a review,
   and never take it silently.
-- Send the page even when the answer is no.
+- Send the write-up even when the answer is no.
