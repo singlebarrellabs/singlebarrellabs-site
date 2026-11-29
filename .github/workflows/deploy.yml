@@ -31,6 +31,8 @@ jobs:
         run: node scripts/sync-projects.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Check the shared page furniture still agrees
+        run: node scripts/check-site.mjs
       # upload-pages-artifact does not overwrite. Re-running a failed job in the
       # same run uploads a second artifact with the same name, and deploy-pages
       # then refuses to guess which one to use. Clearing any earlier attempt keeps

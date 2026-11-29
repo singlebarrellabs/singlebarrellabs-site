@@ -17,6 +17,7 @@ Node script that refreshes the open-source list from GitHub before publishing.
 | `privacy/index.html` | Privacy policy, used as the policy URL for ad lead forms |
 | `styles.css` | Design tokens, components, layout |
 | `scripts/sync-projects.mjs` | Regenerates the open-source list from GitHub |
+| `scripts/check-site.mjs` | Fails the build when the hand-copied header, footer or copyright drift apart between pages |
 | `data/projects.json` | Curated copy, ordering, and exclusions for that list |
 | `sitemap.xml`, `robots.txt` | Search engine configuration |
 | `assets/brand/` | Approved lockup and emblem, trimmed for web |
@@ -73,8 +74,10 @@ Two marker pairs delimit the generated regions — the cards in
 
 The target for the cards is `gridPage` in `data/projects.json`.
 
-The deploy workflow runs `node scripts/sync-projects.mjs` after checkout and
-before the Pages artifact is uploaded. The published page is therefore plain
+The deploy workflow runs `node scripts/sync-projects.mjs`, then
+`node scripts/check-site.mjs`, after checkout and before the Pages artifact is
+uploaded. The check is what stops a page shipping with a footer that disagrees
+with the others. The published page is therefore plain
 static HTML — nothing is fetched in the browser. The committed HTML keeps the
 last generated cards inside the markers, so a local preview and a failed sync
 both leave the page intact.
