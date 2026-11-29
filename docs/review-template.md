@@ -27,12 +27,12 @@ Multiply by the admin rate the client gives you. Say the number and ask if it so
 - A change you can make by hand
 - Automate these two steps, roughly N days of build, needs X from you
 
-**18:00 — Close.** "I'll send the page within two days. If you want it built it's a fixed
-fee; if not, that's the end of it."
+**18:00 — Close.** "I'll send the page within two business days. If you want it built we'll
+quote it; if not, that's the end of it."
 
 Never quote a build price on the call. It goes on the page.
 
-## The page (sent within 48 hours, one page, no deck)
+## The page (one page, no deck, sent within two business days)
 
 **1. What we looked at** — date, and the one document shown.
 
@@ -40,7 +40,7 @@ Never quote a build price on the call. It goes on the page.
 
 **3. How it works now** — numbered steps, who does each, how often.
 
-**4. Hours per month** — the arithmetic, visible. Label the basis: `observed` or `client estimate`.
+**4. Hours per week** — the arithmetic, visible. Label the basis: `observed` or `client estimate`.
 
 **5. What those hours cost** — hours × the rate they gave you. If they gave no rate, say
 "at $X/hour, your figure" and leave it blank.
@@ -60,7 +60,8 @@ number or a support term here until you have one you can defend.
 
 ## Rules
 
-- No files received. Screen share only. If a file arrives by email, delete it and say so.
-- Regulated data (health, financial, legal) is a separate engagement with its own contract
-  terms, quoted accordingly. Never silently accept it under the review.
+- Screen share is the default. A file sent by email is fine; say when you receive it.
+- Regulated data (personal, clinical, financial, legal) is a separate engagement with its
+  own contract terms, quoted accordingly. Ask what it is before accepting it under a review,
+  and never take it silently.
 - Send the page even when the answer is no.
