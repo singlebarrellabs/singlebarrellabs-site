@@ -54,7 +54,7 @@ page honest.
 
 **8. If you want it built** — fixed fee for a defined scope: one workflow, one integration,
 documented handover. Excludes hosting fees, third-party licences, and anything requiring
-patient data. Scope, support period, and fee are set per engagement; do not publish a
+personal or clinical data. Scope, support period, and fee are set per engagement; do not publish a
 number or a support term here until you have one you can defend.
 
 **9. One line at the bottom** — either "worth doing" or "not worth doing".
@@ -62,5 +62,5 @@ number or a support term here until you have one you can defend.
 ## Rules
 
 - No files received. Screen share only. If a file arrives by email, delete it and say so.
-- If the work involves patient records, stop and decline. That is a different engagement.
+- If the work involves patient or clinical records, decline. That is a different engagement, with its own contract requirements.
 - Send the page even when the answer is no.
