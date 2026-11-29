@@ -53,9 +53,9 @@ Never quote a build price on the call. It goes on the page.
 page honest.
 
 **8. If you want it built** — fixed fee for a defined scope: one workflow, one integration,
-documented handover, 30 days of fixes. Excludes hosting fees, third-party licences, and
-anything requiring patient data. Scope and fee are set per engagement; do not publish a
-number here until you have one you can defend.
+documented handover. Excludes hosting fees, third-party licences, and anything requiring
+patient data. Scope, support period, and fee are set per engagement; do not publish a
+number or a support term here until you have one you can defend.
 
 **9. One line at the bottom** — either "worth doing" or "not worth doing".
 
