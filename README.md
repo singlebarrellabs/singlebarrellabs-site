@@ -1,9 +1,11 @@
 # singlebarrellabs-site
 
-Website for Single Barrel Labs, served at <https://singlebarrellabs.com>.
+Website for Single Barrel Labs, served at the uniform resource locator (URL)
+<https://singlebarrellabs.com>.
 
-Static HTML and CSS with one small inline script for the mobile menu. No build
-step, no dependencies, no framework.
+Static HyperText Markup Language (HTML) and Cascading Style Sheets (CSS)
+with one small inline script for the mobile menu. No build step, no
+dependencies, no framework.
 
 ## Files
 
@@ -37,7 +39,8 @@ GITHUB_TOKEN=$(gh auth token) node scripts/sync-projects.mjs
 GITHUB_TOKEN=$(gh auth token) node scripts/sync-projects.mjs --dry-run
 ```
 
-Commit the regenerated `open-source/index.html` when the project list changes.
+Commit the regenerated `open-source/index.html` and `index.html` when the
+project list changes.
 
 ## Docs
 

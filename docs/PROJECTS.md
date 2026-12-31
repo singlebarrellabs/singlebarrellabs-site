@@ -1,8 +1,10 @@
 # Open-source project list
 
 The cards on `/open-source/` and the footer repository links are generated from
-the public repositories of the `singlebarrellabs` org, so a new repository
-appears on the site without an HTML edit.
+the public repositories of the `singlebarrellabs` org, so a new eligible public
+repository appears on the site without a HyperText Markup Language (HTML) edit.
+Archived and forked repositories, the configured site repository (`siteRepo`),
+and names in `exclude` are skipped; see [Configuration](#configuration).
 
 ## Markers
 
@@ -33,8 +35,9 @@ cards is `gridPage` in `data/projects.json`.
 
 Curated `copy` wins over the GitHub description; anything not overridden uses
 the repository's own description, language, and detected licence. Text from the
-API is escaped, while `copy` and `kicker` in `data/projects.json` are trusted
-HTML — so `&middot;` and inline `<code>` are allowed there.
+application programming interface (API) is escaped, while `copy` and `kicker`
+in `data/projects.json` are trusted HTML — so `&middot;` and inline `<code>`
+are allowed there.
 
 Archived and forked repositories are skipped. Without an override, a repository
 with no description gets a generic line and a warning in the workflow log. The
@@ -54,7 +57,7 @@ from 56rem width up).
 ## Sync locally
 
 Sync writes `open-source/index.html` and the footer links in `index.html`.
-Commit the regenerated `open-source/index.html` when the list changes.
+Commit both generated files when the list changes.
 
 ```sh
 GITHUB_TOKEN=$(gh auth token) node scripts/sync-projects.mjs
@@ -67,9 +70,11 @@ GITHUB_TOKEN=$(gh auth token) node scripts/sync-projects.mjs --dry-run
 
 The same check refuses an acronym the reader would have to guess. Each page
 gets an allowlist in `ACRONYM_ALLOWED`: `all` applies to every page (currently
-`AI` and `LLC`), and `open-source/index.html` adds `MCP`, `API`, `OAuth`, `PCB`,
-`SMT`, and `VS`. An abbreviation either appears there with a reason, or it is
-expanded in the page's own text. `MIT` passes only as "MIT license". A new
+`AI` and `LLC`), and `open-source/index.html` adds `MCP` (Model Context
+Protocol), `OAuth` (an open authorization protocol), `PCB` (printed circuit
+board), `SMT` (surface-mount technology), and `VS` (Visual Studio Code). An
+abbreviation either appears there with a reason, or it is expanded in the
+page's own text. `MIT` passes only as "MIT license". A new
 abbreviation fails the build until someone decides which it is. Only visible
 text is checked: comments, scripts, styles, tags, and attributes are stripped
 first.

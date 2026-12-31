@@ -8,18 +8,16 @@ The emblem is approved artwork. Do not redraw, recolor, trace, stretch, or
 regenerate it. The site uses:
 
 - `assets/brand/lockup-dark.png` — horizontal lockup for the charcoal header
-  and footer. Derived from `SBL_Horizontal_Transparent_For_Dark` in the brand
-  kit, trimmed of transparent padding only.
-- `assets/brand/emblem.webp` — the approved master emblem, used decoratively in
-  the hero and as the mobile header mark.
+  and footer.
+- `assets/brand/emblem.webp` — the master emblem, used decoratively in the
+  hero and as the mobile header mark.
 
-The favicon is the one exception to using the emblem. At 16px the emblem's
-ticks, brackets, and barrel collapse into an indistinct smudge, so the tab icon
-uses a reduced glyph built from the mark's own structure: `{ • }` at 16px, and
-`{ [ • ] }` at 32px. It is a legibility stand-in, not a redraw, and it is used
-nowhere except the browser tab. `apple-touch-icon.png` keeps the real emblem.
+The tab icons use a reduced glyph of the mark: `{ • }` in
+`assets/favicon-16.png` and `{ [ • ] }` in `assets/favicon-32.png`.
+`assets/apple-touch-icon.png` uses the full emblem. See `index.html` for where
+each asset is referenced.
 
-Source of truth for the full kit: the private `brand-assets` repository.
+Source of truth for the full kit: the internal brand kit.
 
 ## Design tokens
 
@@ -28,23 +26,29 @@ ink and surface neutrals, rules, accent and focus colours, type scale, spacing,
 container width, radii, and card shadow. Transitions and animations are defined
 on the components that use them and respect `prefers-reduced-motion`.
 
-Typography is Inter, one variable file covering the full weight range. Optical
-sizing is left automatic (`font-optical-sizing: auto`), so display sizes render
-at Inter's display optical size — the "Inter Display" cut of the same typeface.
+Typography is Inter from `assets/fonts/inter-latin-var.woff2`, declared in
+`styles.css` as one variable file covering weights 100 to 900.
+`font-optical-sizing: auto` is set on `body` and on `h1`, `h2`, and `h3`.
 
-Headings use charcoal on ivory and ivory on charcoal. Copper is reserved for
-accents and primary actions; `--copper-deep` is the accessible text colour on
-ivory surfaces.
+Text is charcoal on ivory and light on charcoal. `--copper` and `--copper-deep`
+set accents and primary buttons; `--copper-deep` is the accent and focus colour
+on light surfaces.
 
 ## Editing pages
 
-Each page carries a hand-copied header and footer. Edit all four pages together
-or `node scripts/check-site.mjs` fails. The check covers footer tagline, contact
-block, and legal line, primary nav labels and targets, booking link, privacy
-link, copyright year (`<span id="year">` plus the script that updates `#year`),
-placeholder text, and acronyms (see [docs/PROJECTS.md](docs/PROJECTS.md#checks-and-deploy)).
+Each page carries a hand-copied header and footer. For the fields the check
+compares, edit all four pages together or `node scripts/check-site.mjs` fails.
+The check compares the footer tagline, contact block, and legal line, and the
+primary-nav link labels and targets across pages. It also requires a booking
+link and a privacy link (`/privacy/` on every page except the privacy page),
+the copyright year markup (`<span id="year">` plus the script that updates
+`#year`), no placeholder text, and no unexpanded acronyms (see
+[docs/PROJECTS.md](docs/PROJECTS.md#checks-and-deploy)). It does not compare
+the full header or footer.
 
 ## Accessibility
 
 Semantic landmarks, skip link, visible focus rings, 44px minimum tap targets,
-`prefers-reduced-motion` support, and AA contrast for all text and UI edges.
+and `prefers-reduced-motion` support. Text and UI colours are defined in
+`styles.css`; the design targets Web Content Accessibility Guidelines (WCAG)
+2.x level AA contrast. No automated contrast audit runs in this repository.
