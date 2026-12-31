@@ -42,8 +42,7 @@ uses a reduced glyph built from the mark's own structure: `{ • }` at 16px, and
 `{ [ • ] }` at 32px. It is a legibility stand-in, not a redraw, and it is used
 nowhere except the browser tab. `apple-touch-icon.png` keeps the real emblem.
 
-Source of truth and the full kit:
-`~/Documents/SingleBarrelLabs/brand-assets/`.
+Source of truth for the full kit: the private `brand-assets` repository.
 
 Typography is Inter, one variable file covering the full weight range. Optical
 sizing is left automatic (`font-optical-sizing: auto`), so display sizes render
